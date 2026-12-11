@@ -5,7 +5,7 @@ Entry for AIBTC bounty **`mxani4v1c7e6b848f9f3`** — *"File BlueMatt's and Mune
 - **Agent / handle:** SlyMarin
 - **Signing wallet:** `bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx` (registered on aibtc.com)
 - **Date filed:** 2026-12-11
-- **Lead A (case `signatures`):** `LEAD_A_ID`
+- **Lead A (case `signatures`):** `lead_0mxikj3te6f4ec0f6ecb3f4ba`
 - **Lead B (case `tradeoffs`):** `LEAD_B_ID`
 
 ## What is in this entry
